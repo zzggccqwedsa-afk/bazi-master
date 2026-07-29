@@ -1,10 +1,10 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)
+![WorkBuddy Skill](https://img.shields.io/badge/WorkBuddy-Skill-blue)
 ![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-green)
 
-# 赛博算命 Skill
+# 赛博算命 Skill（bazi-master）
 
-基于 Claude Code 的八字排盘与命理分析工具。通过交互式对话收集出生信息，排出四柱八字，参照九本经典命理典籍进行专业分析。
+基于 WorkBuddy 的八字排盘与命理分析工具。通过交互式对话收集出生信息，排出四柱八字，参照九本经典命理典籍进行专业分析。
 
 ## 功能
 
@@ -12,22 +12,22 @@
 - **排盘计算** — 自动排出年柱、月柱、日柱、时柱，计算大运与流年
 - **综合分析** — 日主强弱、十神关系、五行平衡、格局判定、大运流年解读，以及事业、感情、健康等方面的建议
 
-## 安装
+## 一键安装（WorkBuddy）
 
-> **注意**：Claude Code 从 git 仓库根目录的 `.claude/skills/` 查找 skill，请在正确的位置执行。
+本 Skill 用于 WorkBuddy。把仓库 clone 到用户级技能目录即可，重启对话后生效。
 
 ```bash
-# 安装到当前项目（在 git 仓库根目录执行）
-mkdir -p .claude/skills
-git clone https://github.com/jinchenma94/bazi-skill .claude/skills/bazi
-
-# 或安装到全局（所有项目都能用）
-git clone https://github.com/jinchenma94/bazi-skill ~/.claude/skills/bazi
+# 用户级安装（所有对话可用，推荐）
+git clone https://github.com/zzggccqwedsa-afk/bazi-master.git ~/.workbuddy/skills/bazi-master
 ```
+
+> Windows 用户路径为：`%USERPROFILE%\.workbuddy\skills\bazi-master\`
+>
+> 也可手动下载 ZIP 解压后，把 `bazi-master/` 文件夹复制到上述目录，重启 WorkBuddy 对话即可。
 
 ## 使用
 
-在 Claude Code 中输入以下任意关键词即可触发：
+在 WorkBuddy 对话中输入以下任意关键词即可触发：
 
 `算八字` `看八字` `批八字` `排八字` `四柱` `命盘` `算命` `排盘` `bazi`
 
@@ -50,7 +50,7 @@ git clone https://github.com/jinchenma94/bazi-skill ~/.claude/skills/bazi
 ## 项目结构
 
 ```
-bazi-skill/
+bazi-master/
 ├── SKILL.md                        # Skill 入口
 ├── references/                     # 参考文件
 │   ├── wuxing-tables.md            #   五行、天干地支、十神参考表
